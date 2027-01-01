@@ -14,7 +14,7 @@
 <path d="M450 242h360" stroke="#27454A"/>
 <text x="470" y="264" fill="#5EEAD4">$ catc factorial.cat</text>
 <text x="650" y="264" fill="#F2C14E">120<animate attributeName="opacity" values="0;1" keyTimes="0;.8" calcMode="discrete" dur="7.2s" repeatCount="indefinite"/></text></g>
-<g transform="translate(750 44) scale(0.50)" fill="#E8A65B">
+<g transform="translate(750 44) scale(0.65)" fill="#E8A65B">
 <path fill="none" stroke="#E8A65B" stroke-width="5" stroke-linecap="round" d="M14 -3Q30 2 28 24"><animate attributeName="d" values="M14 -3Q30 2 28 24;M14 -3Q36 0 40 20;M14 -3Q30 2 28 24" dur="3s" repeatCount="indefinite"/></path>
 <path d="M-17 0C-19 -24 -6 -32 4 -30C18 -24 22 -8 19 0Z"/>
 <circle cx="-7" cy="-34" r="12"/><path d="M-18 -39l1-16 11 10zM-6 -46l10-9 1 17z"/>
