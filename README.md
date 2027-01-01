@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Nahidul Islam Rony, web developer from Sylhet, with a walking cat" width="100%" />
+<img src="./assets/banner.svg" alt="Nahidul Islam Rony, with a factorial program in the Cat language" width="100%" />
 
 # Hi, I'm Nahidul Islam Rony
 
@@ -48,7 +48,7 @@ Role-based academic scheduling, notice management, and collaboration platform fo
 [Repository](https://github.com/niRony02/MetroSync) · [Live Demo](https://metrosync-eta.vercel.app)
 
 ### Cat Programming Language (`catc`)
-Custom dynamically typed scripting language with a Flex/Bison AST tree-walking interpreter in C and Node.js runner interface.<br>
+Custom dynamically typed scripting language with a Flex/Bison AST tree-walking interpreter in C and Node.js runner interface. Supports `if`/`else`, `while` and `for` loops, and user-defined functions with recursion.<br>
 `C` `Flex` `Bison` `Node.js`<br>
 [Repository](https://github.com/niRony02/CAT) · [Core Spec](https://github.com/niRony02/CAT-the-programming-language)
 
